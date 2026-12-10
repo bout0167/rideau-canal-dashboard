@@ -1,0 +1,68 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background: #123047;
+    color: white;
+    padding: 30px 6%;
+}
+
+header h1 {
+    margin: 0 0 8px;
+}
+
+main {
+    padding: 30px 6%;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card, .chart-container {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #00000010;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.metric {
+    margin: 12px 0;
+}
+
+.status {
+    font-weight: bold;
+}
+
+.Safe { color: #16a34a; }
+.Caution { color: #d97706; }
+.Unsafe { color: #dc2626; }
+
+.chart-container {
+    margin-top: 25px;
+}
+
+canvas {
+    max-height: 300px;
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 20px 4%;
+    }
+}
